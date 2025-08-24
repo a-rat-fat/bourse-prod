@@ -1,0 +1,5 @@
+[build]
+builder = "NIXPACKS"
+
+[variables]
+PORT = "3000"
